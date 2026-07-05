@@ -6,11 +6,13 @@
   "description": "Agente AI che legge email/calendario e propone azioni, con approvazione umana.",
   "scripts": {
     "dev": "node server.js",
-    "test": "node test_auth.js"
+    "agent": "node agent.js",
+    "test": "node test_auth.js && node test_tools.js"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "googleapis": "^144.0.0",
-    "dotenv": "^16.4.7"
+    "googleapis": "^144.0.0"
   }
 }
