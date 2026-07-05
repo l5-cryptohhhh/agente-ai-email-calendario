@@ -5,9 +5,13 @@
   "type": "module",
   "description": "Agente AI che legge email/calendario e propone azioni, con approvazione umana.",
   "scripts": {
+    "start": "node server.js",
     "dev": "node server.js",
     "agent": "node agent.js",
     "test": "node test_auth.js && node test_tools.js && node test_proposals.js"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.68.0",
