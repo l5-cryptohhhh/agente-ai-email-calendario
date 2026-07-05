@@ -5,6 +5,12 @@
   "type": "module",
   "description": "Agente AI che legge email/calendario e propone azioni, con approvazione umana.",
   "scripts": {
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "test": "node test_auth.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0",
+    "dotenv": "^16.4.7"
   }
 }
