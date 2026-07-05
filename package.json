@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "node server.js",
     "agent": "node agent.js",
-    "test": "node test_auth.js && node test_tools.js"
+    "test": "node test_auth.js && node test_tools.js && node test_proposals.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.68.0",

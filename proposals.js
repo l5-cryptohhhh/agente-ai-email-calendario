@@ -25,3 +25,13 @@ export function addProposal(type, payload, path = PROPOSALS_PATH) {
 export function listProposals(path = PROPOSALS_PATH) {
     return readAll(path);
 }
+
+export function updateStatus(id, status, path = PROPOSALS_PATH) {
+    const all = readAll(path);
+    const proposal = all.find((p) => p.id === Number(id));
+    if (!proposal) return null;
+    proposal.status = status;
+    proposal.decided_at = new Date().toISOString();
+    fs.writeFileSync(path, JSON.stringify(all, null, 2));
+    return proposal;
+}
